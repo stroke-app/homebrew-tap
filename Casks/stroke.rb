@@ -1,13 +1,13 @@
 cask "stroke" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.11.1"
+  version "3.11.2"
 
   on_arm do
-    sha256 "618cd0021e4ef42e3511faf3b62a560e9a996a50eb9862d7056d997a76d7fab6"
+    sha256 "a9437bce5ab1387a0736dbdbb371c3058196c76c9f66e86935f7b8757afbd2e2"
   end
   on_intel do
-    sha256 "4085c4196d522fbbd9a766bb1cba9227b0ef7df38621e2b48b963d1f6cd56d75"
+    sha256 "2366e2646cacae179d95617e087782d4df8efa54d0aa024713a2191ebf99e0d5"
   end
 
   url "https://github.com/stroke-app/stroke/releases/download/v#{version}/stroke_#{version}_#{arch}.dmg"
