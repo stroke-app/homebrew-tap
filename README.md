@@ -1,14 +1,14 @@
 # Homebrew Tap for Stroke
 
-A [Homebrew](https://brew.sh) tap for [Stroke](https://github.com/broisnischal/stroke) — a fast desktop database client for PostgreSQL, MySQL, SQLite, and Cloudflare D1.
+A [Homebrew](https://brew.sh) tap for [Stroke](https://stroke.click), the free, open source database client for PostgreSQL, MySQL, SQLite, MongoDB, Redis and 23 more.
 
 ## Install
 
 ```sh
-brew install --cask broisnischal/tap/stroke
+brew install --cask stroke-app/tap/stroke
 ```
 
-That's it — no Gatekeeper warnings, no manual `xattr`. Homebrew handles the quarantine flag for you.
+No Gatekeeper warnings and no manual `xattr`. Homebrew handles the quarantine flag for you.
 
 ## Update
 
@@ -26,4 +26,4 @@ brew uninstall --cask stroke
 
 ---
 
-The cask here is kept in sync with the latest [Stroke release](https://github.com/broisnischal/stroke/releases) automatically by [`update-cask.yml`](.github/workflows/update-cask.yml).
+The cask here is kept in sync with the latest [Stroke release](https://github.com/stroke-app/stroke/releases) automatically by [`update-cask.yml`](.github/workflows/update-cask.yml).

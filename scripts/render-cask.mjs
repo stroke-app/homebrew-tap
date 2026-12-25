@@ -22,7 +22,7 @@ const cask = `cask "stroke" do
 
   url "https://github.com/stroke-app/stroke/releases/download/v#{version}/stroke_#{version}_#{arch}.dmg"
   name "Stroke"
-  desc "Fast desktop database client for PostgreSQL, MySQL, SQLite, and Cloudflare D1"
+  desc "Free, open source database client for PostgreSQL, MySQL, SQLite, MongoDB and Redis"
   homepage "https://github.com/stroke-app/stroke"
 
   app "Stroke.app"
